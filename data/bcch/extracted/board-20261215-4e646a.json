@@ -1,0 +1,57 @@
+{
+  "speech_id": "board-20261215-4e646a",
+  "bc": "bcch",
+  "track": "colegiado",
+  "doc_type": "comunicado",
+  "member_id": "board",
+  "title": "Comunicado 2026-12-15",
+  "date": "2026-12-15",
+  "meeting_date": "2026-12-15",
+  "url": "https://www.bcentral.cl/documents/33528/8926938/Comunicado+RPM+diciembre+2026.pdf/f86515f1-6c67-1a40-1ac5-221e57f1e379?version=1.0&t=1797366387744",
+  "source": "bcch",
+  "non_policy": false,
+  "decision": {"action": "hike", "rate": "4.75%", "vote": "4-1", "dissents": ["Naudon (subir 50pb)"]},
+  "summary": "The BCCh Council raised the policy rate by 25bp to 4.75%, its first hike in the cycle, with Vice-President Naudon dissenting in favor of a larger 50bp move. This is a clear hawkish escalation from the October communique, which still held at 4.5% with only an upside-risk tilt: headline inflation has kept rising to 4.8% in November (above the September IPoM), the December IPoM now sees inflation around 5% in the coming months and delays the return to the 3% target to mid-2028. The Council judges that keeping a real monetary-policy impulse similar to September, against higher projected inflation, requires a higher nominal TPM path, and it frames the decision around a cumulative overshoot that persists near the end of the policy horizon, with recent peso depreciation adding to the volatile-driven price pressures. The hawkish read is tempered by still-benign core inflation (3.2-3.4%), two-year expectations anchored at 3.0-3.2%, and a deepening weakness in activity and the labor market that the Council acknowledges could prove more persistent than expected, leaving the future path explicitly two-sided.",
+  "key_quotes": [
+    {
+      "quote": "En su Reunión de Política Monetaria, el Consejo del Banco Central de Chile acordó subir la tasa de interés de política monetaria en 25 puntos base, hasta 4,75%.",
+      "context": "First hike of the cycle, to 4.75%",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "El Vicepresidente señor Naudon votó por aumentar la TPM en 50 puntos base.",
+      "context": "Hawkish dissent: one Consejero preferred a larger 50bp hike",
+      "dimension": "near_term_bias"
+    },
+    {
+      "quote": "Ante la mayor inflación proyectada, esto implica una trayectoria de TPM nominal más alta.",
+      "context": "Council signals a higher nominal TPM path to keep the real impulse against higher projected inflation",
+      "dimension": "policy_stance_read"
+    },
+    {
+      "quote": "En noviembre, la variación anual del IPC total llegó a 4,8%, superando lo previsto en el IPoM de septiembre.",
+      "context": "Headline inflation keeps rising and is above the September IPoM path; convergence to 3% delayed to mid-2028",
+      "dimension": "inflation_conviction"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 3.0,
+    "mandate_weight": 2.5,
+    "inflation_conviction": 3.5,
+    "labor_concern": 2.5,
+    "policy_stance_read": 3.0,
+    "near_term_bias": {"direction": "hike", "pace": "data-dependent"},
+    "theme_flags": ["commodities", "fx_passthrough", "dollar", "external_rates", "fiscal", "ai_productivity"]
+  },
+  "drivers": {
+    "supply_shocks": {"intensity": 3, "push": "hawkish"},
+    "underlying_inflation": {"intensity": 2, "push": "hawkish"},
+    "fx_external": {"intensity": 2, "push": "hawkish"},
+    "labor_market": {"intensity": 2, "push": "dovish"},
+    "growth_demand": {"intensity": 3, "push": "dovish"},
+    "other": {"intensity": 2, "push": "neutral"}
+  },
+  "extractor_model": "claude-opus-4-8",
+  "extracted_at": "2026-12-15T00:00:00Z",
+  "rubric_version": "1.0-generic"
+}
