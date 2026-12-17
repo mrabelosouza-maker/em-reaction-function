@@ -14,9 +14,11 @@
     "action": "hold",
     "rate": "6.25%",
     "vote": "4-1",
-    "dissents": ["Heath (hike)"]
+    "dissents": [
+      "Heath (hike)"
+    ]
   },
-  "summary": "Banxico's Board held the overnight rate at 6.25%, delivering exactly the extended pause its 5 November communique had flagged ('por un tiempo prolongado'). The decision was 4-1, but the lone dissent flipped direction: Jonathan Heath now voted to HIKE 25bp to 6.50%, versus the two hold dissents (Borja, Heath) that had opposed the November cut. The Board keeps the upside tilt to the inflation risk balance and revised Q4 2026 and Q1 2027 headline forecasts up on a non-core shock, even as core eased to 3.65%, it judges no generalized price pressures, FX pass-through limited given slack, and restriction still operating. Forward guidance repeats that holding the rate for a prolonged period at the current level will support convergence to target by end-2027, with no reopening of the easing path. Versus the November hawkish cut, the message is a notch more hawkish: easing is on hold, the risk balance stays tilted up, and the sole dissent now argues for a hike rather than for holding.",
+  "summary": "Banxico's Board held the overnight rate at 6.25%, delivering the prolonged pause its 5 November communique had flagged ('por un tiempo prolongado'), with no bias to resume cuts and the upside tilt to the inflation risk balance kept. Headline forecasts for Q4 2026 and Q1 2027 were revised up on a non-core shock, but core was left unchanged and is easing, the Board judges disinflation is continuing with no generalized price pressures, and it keeps downplaying the peso's depreciation: given slack, FX pass-through 'sería limitado', and restriction is still operating. The lone dissent, Heath voting for a hike at his last meeting before his term ends, carries little signal for the Board's reaction function. Versus the November hawkish cut, the message moves from a one-off cut with a pause signalled to the pause itself, a comfortable hold with upside risks rather than a shift toward tightening.",
   "key_quotes": [
     {
       "quote": "decidió por mayoría mantener el objetivo para la Tasa de Interés Interbancaria a un día en 6.25%",
@@ -34,14 +36,14 @@
       "dimension": "inflation_conviction"
     },
     {
-      "quote": "Votó a favor de incrementar en 25 puntos base el objetivo para la Tasa de Interés Interbancaria a un día a un nivel de 6.50% Jonathan Heath.",
-      "context": "The lone dissent now favours a hike rather than a hold, a hawkish shift in the dissent",
-      "dimension": "policy_stance_read"
+      "quote": "ante las condiciones de holgura prevalecientes el traspaso de movimientos cambiarios a los precios sería limitado",
+      "context": "The Board keeps downplaying FX pass-through after the peso's depreciation, citing slack",
+      "dimension": "inflation_conviction"
     }
   ],
   "llm_scores": {
-    "composite_hawk_dove": 1.0,
-    "mandate_weight": 1.0,
+    "composite_hawk_dove": 0.5,
+    "mandate_weight": 0.5,
     "inflation_conviction": 2.0,
     "labor_concern": 2.0,
     "policy_stance_read": 2.0,
@@ -59,12 +61,30 @@
     ]
   },
   "drivers": {
-    "supply_shocks": {"intensity": 2, "push": "hawkish"},
-    "underlying_inflation": {"intensity": 2, "push": "neutral"},
-    "fx_external": {"intensity": 2, "push": "hawkish"},
-    "labor_market": {"intensity": 0, "push": "neutral"},
-    "growth_demand": {"intensity": 3, "push": "dovish"},
-    "other": {"intensity": 2, "push": "neutral"}
+    "supply_shocks": {
+      "intensity": 2,
+      "push": "hawkish"
+    },
+    "underlying_inflation": {
+      "intensity": 2,
+      "push": "neutral"
+    },
+    "fx_external": {
+      "intensity": 2,
+      "push": "dovish"
+    },
+    "labor_market": {
+      "intensity": 0,
+      "push": "neutral"
+    },
+    "growth_demand": {
+      "intensity": 3,
+      "push": "dovish"
+    },
+    "other": {
+      "intensity": 2,
+      "push": "dovish"
+    }
   },
   "extractor_model": "claude-opus-4-8",
   "extracted_at": "2026-12-17T00:00:00Z",
