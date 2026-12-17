@@ -1,0 +1,74 @@
+{
+  "speech_id": "board-20261119-923bf2",
+  "bc": "banxico",
+  "track": "colegiado",
+  "doc_type": "ata",
+  "member_id": "board",
+  "title": "Minuta 2026-11-05",
+  "date": "2026-11-19",
+  "meeting_date": "2026-11-05",
+  "url": "https://www.banxico.org.mx/publicaciones-y-prensa/minutas-de-las-decisiones-de-politica-monetaria/{FF5D1AD4-3138-F1D7-ACE6-2D54E7072094}.pdf",
+  "source": "banxico",
+  "non_policy": false,
+  "decision": {
+    "action": "cut",
+    "rate": "6.25%",
+    "vote": "3-2",
+    "dissents": ["Borja (hold)", "Heath (hold)"]
+  },
+  "summary": "The minutes of the 5 November meeting record a split 3-2 cut of 25bp to 6.25%, framed by the majority as a one-off 'ajuste puntual' followed by a prolonged pause, with the cutters explicitly ruling out the start of a sequence of reductions. The majority rationale is dovish-for-a-cut -- disinflation continuing, persistent slack, no demand pressures and limited FX pass-through even after a ~5.5% peso depreciation -- but it keeps the balance of inflation risks tilted to the upside. The two dissenters are firmly hawkish: Borja warns that actively decoupling from a broad set of central banks loosens Mexico's relative stance and could delay convergence, while Heath argues a further cut weakens the stance and that the real rate should move away from, not toward, neutrality, with the differential against the Fed already below historic lows ahead of an expected December Fed hike; a third voter even frames the live debate as pausing versus hiking. Versus the previous minutes (Minuta 2026-09-24), where the Board held unanimously 5-0 while members quietly reopened the easing question, the easing door that was opening has now been used once and shut again: the Board delivers the cut but signals a prolonged hold, and the split widens from unanimity to 3-2 with a hawkish dissent bloc.",
+  "key_quotes": [
+    {
+      "quote": "con la presencia de todos sus miembros, decidió realizar un ajuste puntual y por mayoría reducir en 25 puntos base el objetivo para la Tasa de Interés Interbancaria a un día a un nivel de 6.25%.",
+      "context": "The cut to 6.25% is framed as a one-off adjustment, approved by majority (3-2)",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "Hacia delante, la Junta de Gobierno considera que mantener la tasa por un tiempo prolongado en el nivel alcanzado apoyará la convergencia de la inflación a su meta y será adecuado para enfrentar los retos macroeconómicos externos.",
+      "context": "Forward guidance signals a prolonged pause after the cut",
+      "dimension": "near_term_bias"
+    },
+    {
+      "quote": "ello representaría un ajuste fino del grado de restricción monetaria, descartando el inicio de una secuencia de reducciones.",
+      "context": "A cutter frames the move as fine-tuning restriction, explicitly ruling out a new easing cycle",
+      "dimension": "policy_stance_read"
+    },
+    {
+      "quote": "ante una postura monetaria cuya suficiencia no está garantizada, el debate debería ser entre pausar o incrementar la tasa.",
+      "context": "A dissenter sees the risk balance as intensified to the upside and argues the real debate is between holding and hiking, not cutting",
+      "dimension": "inflation_conviction"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": -1.0,
+    "mandate_weight": 0.5,
+    "inflation_conviction": 2.0,
+    "labor_concern": 2.5,
+    "policy_stance_read": 2.0,
+    "near_term_bias": {
+      "direction": "hold",
+      "pace": "patient"
+    },
+    "theme_flags": [
+      "fx_passthrough",
+      "external_rates",
+      "dollar",
+      "commodities",
+      "r_star",
+      "minimum_wage",
+      "fiscal",
+      "credibility"
+    ]
+  },
+  "drivers": {
+    "supply_shocks": {"intensity": 3, "push": "hawkish"},
+    "underlying_inflation": {"intensity": 3, "push": "neutral"},
+    "fx_external": {"intensity": 3, "push": "neutral"},
+    "labor_market": {"intensity": 2, "push": "dovish"},
+    "growth_demand": {"intensity": 3, "push": "dovish"},
+    "other": {"intensity": 2, "push": "dovish"}
+  },
+  "extractor_model": "claude-opus-4-8",
+  "extracted_at": "2026-12-17T00:00:00Z",
+  "rubric_version": "1.0-generic"
+}

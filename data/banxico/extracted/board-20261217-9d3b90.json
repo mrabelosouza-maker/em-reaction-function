@@ -1,0 +1,72 @@
+{
+  "speech_id": "board-20261217-9d3b90",
+  "bc": "banxico",
+  "track": "colegiado",
+  "doc_type": "comunicado",
+  "member_id": "board",
+  "title": "Comunicado 2026-12-17",
+  "date": "2026-12-17",
+  "meeting_date": "2026-12-17",
+  "url": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/{14AC4FB4-390E-3B0C-BA3D-C035E78959FF}.pdf",
+  "source": "banxico",
+  "non_policy": false,
+  "decision": {
+    "action": "hold",
+    "rate": "6.25%",
+    "vote": "4-1",
+    "dissents": ["Heath (hike)"]
+  },
+  "summary": "Banxico's Board held the overnight rate at 6.25%, delivering exactly the extended pause its 5 November communique had flagged ('por un tiempo prolongado'). The decision was 4-1, but the lone dissent flipped direction: Jonathan Heath now voted to HIKE 25bp to 6.50%, versus the two hold dissents (Borja, Heath) that had opposed the November cut. The Board keeps the upside tilt to the inflation risk balance and revised Q4 2026 and Q1 2027 headline forecasts up on a non-core shock, even as core eased to 3.65%, it judges no generalized price pressures, FX pass-through limited given slack, and restriction still operating. Forward guidance repeats that holding the rate for a prolonged period at the current level will support convergence to target by end-2027, with no reopening of the easing path. Versus the November hawkish cut, the message is a notch more hawkish: easing is on hold, the risk balance stays tilted up, and the sole dissent now argues for a hike rather than for holding.",
+  "key_quotes": [
+    {
+      "quote": "decidió por mayoría mantener el objetivo para la Tasa de Interés Interbancaria a un día en 6.25%",
+      "context": "The Board holds the policy rate by majority (4-1), with all members present",
+      "dimension": "composite_hawk_dove"
+    },
+    {
+      "quote": "Hacia delante, la Junta de Gobierno considera que mantener la tasa por un tiempo prolongado en el nivel actual apoyará la convergencia de la inflación a su meta y será adecuado para enfrentar los retos macroeconómicos externos.",
+      "context": "Forward guidance confirms an extended hold, with no bias to resume cuts",
+      "dimension": "near_term_bias"
+    },
+    {
+      "quote": "Se considera que el balance de riesgos respecto de la trayectoria prevista para la inflación en el horizonte de pronóstico mantiene un sesgo al alza.",
+      "context": "The upside tilt to the inflation risk balance is maintained",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "Votó a favor de incrementar en 25 puntos base el objetivo para la Tasa de Interés Interbancaria a un día a un nivel de 6.50% Jonathan Heath.",
+      "context": "The lone dissent now favours a hike rather than a hold, a hawkish shift in the dissent",
+      "dimension": "policy_stance_read"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 1.0,
+    "mandate_weight": 1.0,
+    "inflation_conviction": 2.0,
+    "labor_concern": 2.0,
+    "policy_stance_read": 2.0,
+    "near_term_bias": {
+      "direction": "hold",
+      "pace": "patient"
+    },
+    "theme_flags": [
+      "fx_passthrough",
+      "external_rates",
+      "dollar",
+      "commodities",
+      "tariffs",
+      "credibility"
+    ]
+  },
+  "drivers": {
+    "supply_shocks": {"intensity": 2, "push": "hawkish"},
+    "underlying_inflation": {"intensity": 2, "push": "neutral"},
+    "fx_external": {"intensity": 2, "push": "hawkish"},
+    "labor_market": {"intensity": 0, "push": "neutral"},
+    "growth_demand": {"intensity": 3, "push": "dovish"},
+    "other": {"intensity": 2, "push": "neutral"}
+  },
+  "extractor_model": "claude-opus-4-8",
+  "extracted_at": "2026-12-17T00:00:00Z",
+  "rubric_version": "1.0-generic"
+}
