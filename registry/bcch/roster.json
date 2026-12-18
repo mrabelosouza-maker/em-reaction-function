@@ -17,6 +17,11 @@
       "member_id": "naudon",
       "name": "Alberto Naudon",
       "role": "Vicepresidente"
+    },
+    {
+      "member_id": "soto",
+      "name": "Claudio Soto",
+      "role": "Consejero"
     }
   ]
 }
