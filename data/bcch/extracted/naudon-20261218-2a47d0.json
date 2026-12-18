@@ -1,0 +1,55 @@
+{
+  "speech_id": "naudon-20261218-2a47d0",
+  "member_id": "naudon",
+  "title": "Libertad y Desarrollo: Depreciation Pass-Through and the Lessons of 2014 Justify Raising Rates Despite Weak Activity",
+  "date": "2026-12-18",
+  "bc": "bcch",
+  "track": "membro",
+  "doc_type": "fala_publica",
+  "url": "https://www.bcentral.cl",
+  "source": "bcch (discurso em PDF colado pelo analista; texto integral)",
+  "non_policy": false,
+  "summary": "Three days after the Council's first hike of the cycle (25bp to 4.75%, with Naudon dissenting for 50bp), Naudon gives a full written speech that explains the hike against the obvious objection of a contracting economy: what matters is the real rate, and with higher projected inflation a constant nominal rate would ease policy, so keeping the real impulse of September requires a higher nominal path. The core of the speech is the peso: domestic weakness, tighter financial conditions and lower copper have driven a real depreciation that now matters more than oil (FX-sensitive goods are about half the CPI basket), firms have less margin room to absorb costs, pass-through could exceed history, survey expectations react about three times faster once inflation is above 4.5%, and the December IPoM revised core inflation up significantly for the first time in the cycle. His own hawkish twist is the 2013-15 episode, when the Bank kept cutting with inflation above 4% expecting transitory FX effects and had to hike in 2015: a succession of depreciations can keep inflation high for a long time, and it is hard to know how much slack will help. He does not mention his dissent and keeps the IPoM's two-sided corridor, larger slack, gradual real-exchange-rate reversion and anchored two-year expectations as counterweights, with 10% unemployment cited. This is a sharp shift from his November HSBC slides, which read as a balanced hold with a look-through-volatiles argument; in tone it sits close to the December communique, more explicit than it on the risk that weakness raises inflation in the short run via the peso.",
+  "key_quotes": [
+    {
+      "quote": "¿Por qué subir la tasa cuando las perspectivas de actividad se han deteriorado tanto?",
+      "context": "Opens the policy section; he answers with the real-rate argument (constant nominal rate with higher expected inflation = more stimulus).",
+      "dimension": "policy_stance_read"
+    },
+    {
+      "quote": "Una sucesión de depreciaciones, cada una con efectos transitorios, puede mantener elevada la inflación durante bastante tiempo.",
+      "context": "First lesson he draws from 2013-15, when the Bank cut with inflation above 4% and had to hike in 2015.",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "Nuestro escenario central supone un traspaso del tipo de cambio a los precios similar al histórico, aunque existe el riesgo de que sea mayor.",
+      "context": "Firms cut margins to absorb the oil shock and have less room now; FX-sensitive items are about half the CPI.",
+      "dimension": "inflation_conviction"
+    },
+    {
+      "quote": "En sentido contrario, estimamos que las holguras de la economía son mayores de lo que preveíamos en septiembre, lo que contribuirá a moderar la inflación.",
+      "context": "Counterweight: larger slack, gradual RER reversion and two-year expectations at 3.0-3.2%.",
+      "dimension": "mandate_weight"
+    }
+  ],
+  "llm_scores": {
+    "composite_hawk_dove": 3.0,
+    "mandate_weight": 2.5,
+    "inflation_conviction": 3.5,
+    "labor_concern": 2.0,
+    "policy_stance_read": 2.0,
+    "near_term_bias": {"direction": "hike", "pace": "data-dependent"},
+    "theme_flags": ["fx_passthrough", "credibility", "commodities", "indexation", "external_rates"]
+  },
+  "drivers": {
+    "supply_shocks": {"intensity": 2, "push": "hawkish"},
+    "underlying_inflation": {"intensity": 2, "push": "hawkish"},
+    "fx_external": {"intensity": 3, "push": "hawkish"},
+    "labor_market": {"intensity": 1, "push": "dovish"},
+    "growth_demand": {"intensity": 2, "push": "dovish"},
+    "other": {"intensity": 2, "push": "hawkish"}
+  },
+  "extractor_model": "claude-opus-5-5",
+  "extracted_at": "2026-12-18T00:00:00Z",
+  "rubric_version": "1.0-generic"
+}
